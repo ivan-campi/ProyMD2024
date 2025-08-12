@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Local De Ropa</title>
+</head>
+<body>
+<h1>Campestra Clothes</h1>
+<br>
+<img src="https://static.vecteezy.com/system/resources/previews/012/267/057/non_2x/initial-cc-
+letter-royal-luxury-logo-template-in-art-for-luxurious-branding-projects-and-other-illustration-
+vector.jpg"alt="meli">
+<br>
+<p>
+Esta es la pagina web de la tienda Campestra Clothes. Este sera el medio por el cual
+comunicaremos y publicaremos las prendas que entren y sus respectivos precios.
+</p>
+<p>
+Ahora paso a subir las prendas disponibles por el momento con sus precios al dia.
+</p>
+<br>
+<img src="https://encrypted-tbn1.gstatic.com/shopping?
+q=tbn:ANd9GcTQ4RSdMpvDmumitGNu55y1-
+ON7I3wM6GwptpBmPkUFa_3WHsL-8nY6PnkWKzwRUdY9FIQyB87p2w_ri3iL-
+pS1C9pdGvvjDNGZV_E68isyg-FL4m7np3LvEF0" alt="campi">
+<br>
+<br>
+<h3>Para niños adidas Conjunto graphic:ARS 79,999
+<a href="https://www.adidas.com.ar/conjunto-de-remera-y-short-para-ninos/JX3884.html">Click
+para Comprar</a>
+<br>
+<img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/
+da8e9e55b62940e28c6e092a133f3bcd_9366/Camiseta_titular_del_AS_Roma_25-
+26_Granate_JP4184_21_model.jpg" alt="roma">
+<br>
+<br>
+<p>
+Camiseta titular del AS Roma 25/26:ARS 119.999
+</p>
+<a href="https://www.adidas.com.ar/camiseta-titular-del-as-roma-25-26/JP4184.html">Click para
+Comprar</a>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
